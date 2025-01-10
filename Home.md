@@ -1,6 +1,5 @@
 # Set-up
 **IIS**
-**(Doesn't work ATM, since there are no releases built yet)**
 1) Create a new Site in IIS for: </br>
 Front-end</br>
 Back-end</br></br>
